@@ -2,7 +2,7 @@ const en = {
   meta: {
     defaultTitle: "Website Development in Tbilisi from ₾1,000 | Gargari",
     description:
-      "Website development in Tbilisi, Georgia: business and corporate websites, landing pages, online stores and web apps. Fast, SEO-ready websites from ₾1,000, launched in 2–3 weeks.",
+      "Website development in Tbilisi, Georgia: business and corporate websites, landing pages, online stores and web apps. Fast, SEO-ready websites from ₾1,000, launched in 2–4 weeks.",
     ogTitle: "Gargari (გარგარი): Website Development and Web Design",
     keywords: [
       "website development Georgia",
@@ -222,7 +222,7 @@ const en = {
       {
         question: "How long does a project take?",
         answer:
-          "Most landing pages ship in 2-3 weeks. Larger web apps and stores run 4-8 weeks depending on scope.",
+          "Most landing pages ship in 2-4 weeks. Larger web apps and stores run 4-8 weeks depending on scope.",
       },
       {
         question: "How is a project priced?",
@@ -367,7 +367,7 @@ const en = {
     paragraphs: [
       "Gargari (გარგარი) builds websites in Tbilisi and across Georgia: business and corporate websites, landing pages, online stores and web applications. Every site is built from scratch, with no templates, around your business and your customers.",
       "A good website is more than a nice design. It has to load fast, work well on phones and be found on Google, so new customers can find you on their own. That is why every project includes SEO foundations, analytics and speed optimisation from the start.",
-      "Websites start from ₾1,000, and a landing page typically launches in 2–3 weeks. You get a fixed price within two days of the brief and a staging link from the first week.",
+      "Websites start from ₾1,000, and a landing page typically launches in 2–4 weeks. You get a fixed price within two days of the brief and a staging link from the first week.",
     ],
     linksTitle: "Choose the website you need",
     faqEyebrow: "Questions",
@@ -382,7 +382,7 @@ const en = {
       {
         question: "How long does it take to build a website?",
         answer:
-          "Landing pages and business websites typically launch in 2–3 weeks; online stores and web applications take 4–8 weeks depending on scope.",
+          "Landing pages and business websites typically launch in 2–4 weeks; online stores and web applications take 4–8 weeks depending on scope.",
       },
       {
         question: "Is SEO included?",

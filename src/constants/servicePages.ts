@@ -46,13 +46,13 @@ export const servicePages: ServicePage[] = [
         summary: "ერთ- და მრავალგვერდიანი საიტები ბიზნესისთვის, სერვისებისა და კამპანიებისთვის.",
         metaTitle: "ლენდინგ გვერდის და სავიზიტო საიტის დამზადება ₾1,000-დან",
         metaDescription:
-          "ლენდინგ გვერდის, სავიზიტო და კორპორატიული საიტის დამზადება და აწყობა. სწრაფი, მობილურზე მორგებული და SEO-სთვის მზა ვებსაიტი 2–3 კვირაში, ფასი ₾1,000-დან.",
+          "ლენდინგ გვერდის, სავიზიტო და კორპორატიული საიტის დამზადება. სწრაფი, მობილურზე მორგებული და SEO-სთვის მზა ვებსაიტი 2–4 კვირაში, ფასი ₾1,000-დან.",
         eyebrow: "ლენდინგი და სავიზიტო საიტი",
         title: "ლენდინგ გვერდისა და სავიზიტო საიტის დამზადება",
         intro:
           "ერთ- ან მრავალგვერდიანი საიტი თქვენი ბიზნესისთვის, სერვისისთვის ან სარეკლამო კამპანიისთვის. ვაწყობთ ნულიდან, შაბლონის გარეშე: სწრაფად იტვირთება, ტელეფონზე კარგად ჩანს და Google-ში მოსაძებნად პირველივე დღიდან მზადაა.",
         price: "₾1,000-დან",
-        timeline: "2–3 კვირა",
+        timeline: "2–4 კვირა",
         sections: [
           {
             heading: "ვისთვისაა ლენდინგი ან სავიზიტო საიტი",
@@ -67,7 +67,7 @@ export const servicePages: ServicePage[] = [
             ],
           },
           {
-            heading: "რა შედის საიტის დამზადებასა და აწყობაში",
+            heading: "რა შედის საიტის დამზადებაში",
             bullets: [
               "საიტის სტრუქტურა და ტექსტების დალაგება ბრიფის მიხედვით",
               "ინდივიდუალური დიზაინი, რომელსაც დეველოპმენტამდე ამტკიცებთ",
@@ -84,7 +84,7 @@ export const servicePages: ServicePage[] = [
             heading: "ლენდინგ გვერდის დამზადების ფასი და ვადები",
             paragraphs: [
               "ლენდინგ გვერდისა და სავიზიტო საიტის დამზადების ფასი ₾1,000-დან იწყება. საბოლოო ფასი დამოკიდებულია გვერდების რაოდენობაზე, ენებზე და დამატებით ფუნქციებზე, მაგალითად ჯავშნის ფორმაზე ან ბლოგზე. ფიქსირებულ ფასს ბრიფიდან ორ დღეში გიგზავნით და მუშაობის დროს ის არ იცვლება.",
-              "საშუალოდ ლენდინგი 2–3 კვირაში ეშვება. სატესტო ბმულს პირველივე კვირიდან ხედავთ, ასე რომ ყოველ ეტაპზე იცით, სად ვართ.",
+              "საშუალოდ ლენდინგი 2–4 კვირაში ეშვება. სატესტო ბმულს პირველივე კვირიდან ხედავთ, ასე რომ ყოველ ეტაპზე იცით, სად ვართ.",
             ],
           },
           {
@@ -122,13 +122,13 @@ export const servicePages: ServicePage[] = [
         summary: "Single and multi-page websites for businesses, services and campaigns.",
         metaTitle: "Landing Page & Business Website Development from ₾1,000",
         metaDescription:
-          "Landing page, business and corporate website development in Tbilisi, Georgia. Fast, mobile-first, SEO-ready websites in 2–3 weeks, from ₾1,000.",
+          "Landing page, business and corporate website development in Tbilisi, Georgia. Fast, mobile-first, SEO-ready websites in 2–4 weeks, from ₾1,000.",
         eyebrow: "Landing pages & business websites",
         title: "Landing page and business website development",
         intro:
           "A single or multi-page website for your business, service or ad campaign. Built from scratch, no templates: it loads fast, looks right on phones and is ready to be found on Google from day one.",
         price: "from ₾1,000",
-        timeline: "2–3 weeks",
+        timeline: "2–4 weeks",
         sections: [
           {
             heading: "Who a landing page or business website is for",
@@ -160,7 +160,7 @@ export const servicePages: ServicePage[] = [
             heading: "Landing page price and timeline",
             paragraphs: [
               "Landing pages and business websites start from ₾1,000. The final price depends on the number of pages, languages and extra features such as a booking form or a blog. You get a fixed price within two days of the brief, and it does not change during the work.",
-              "A landing page typically launches in 2–3 weeks. You see a staging link from the first week, so you always know where things stand.",
+              "A landing page typically launches in 2–4 weeks. You see a staging link from the first week, so you always know where things stand.",
             ],
           },
           {
@@ -205,7 +205,7 @@ export const servicePages: ServicePage[] = [
         summary: "ინტერნეტ მაღაზია კატალოგით, კალათითა და ბანკის ონლაინ გადახდით.",
         metaTitle: "ონლაინ მაღაზიის დამზადება: კატალოგი, კალათა, ონლაინ გადახდა",
         metaDescription:
-          "ონლაინ მაღაზიის დამზადება და აწყობა: პროდუქტების კატალოგი, კალათა, ბანკის ონლაინ გადახდა, მიწოდება და მართვის პანელი. სწრაფი და Google-ისთვის ოპტიმიზებული ინტერნეტ მაღაზია.",
+          "ონლაინ მაღაზიის დამზადება: პროდუქტების კატალოგი, კალათა, ბანკის ონლაინ გადახდა, მიწოდება და მართვის პანელი. სწრაფი და Google-ისთვის ოპტიმიზებული ინტერნეტ მაღაზია.",
         eyebrow: "ონლაინ მაღაზია",
         title: "ონლაინ მაღაზიის დამზადება",
         intro:
@@ -336,7 +336,7 @@ export const servicePages: ServicePage[] = [
         summary: "ჯავშნის სისტემები, პორტალები, მართვის პანელები და შიდა ინსტრუმენტები.",
         metaTitle: "ვებ აპლიკაციის დამზადება: პორტალი, ჯავშნის სისტემა, CRM",
         metaDescription:
-          "ვებ აპლიკაციის დამზადება და აწყობა: ჯავშნის სისტემები, პორტალები, მართვის პანელები და შიდა ინსტრუმენტები, თქვენს ბიზნეს პროცესზე მორგებული. დიზაინიდან გაშვებამდე ერთი გუნდი.",
+          "ვებ აპლიკაციის დამზადება: ჯავშნის სისტემები, პორტალები, მართვის პანელები და შიდა ინსტრუმენტები, თქვენს ბიზნეს პროცესზე მორგებული. დიზაინიდან გაშვებამდე ერთი გუნდი.",
         eyebrow: "ვებ აპლიკაცია",
         title: "ვებ აპლიკაციის დამზადება",
         intro:
